@@ -1,2 +1,2 @@
-# C_Code
-learned c codes
+# Learned_C-Code
+working codes
